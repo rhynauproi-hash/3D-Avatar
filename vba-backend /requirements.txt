@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+websockets
+elevenlabs
+python-dotenv
+pydantic
+pydantic-settings
+python-multipart
+# pyaudio
+# wave
